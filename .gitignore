@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+apps/*/.env
+apps/*/.env.*
+!apps/*/.env.example
+
+# Dependencies and build output
+node_modules/
+vendor/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Test output
+test-results/
+playwright-report/
+.phpunit.cache/
+.phpunit.result.cache
+
+# Logs and local runtime files
+*.log
+*.err
+apps/api/storage/logs/*
+apps/api/storage/framework/cache/*
+apps/api/storage/framework/sessions/*
+apps/api/storage/framework/views/*
+!apps/api/storage/**/.gitignore
+
+# Backups
+backups/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
